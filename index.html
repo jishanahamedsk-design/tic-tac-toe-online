@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🔥 Advanced Tic Tac Toe</h1>
+
+<div class="controls">
+
+    <select id="mode">
+        <option value="ai">Play vs AI 🤖</option>
+        <option value="2p">2 Player 👥</option>
+    </select>
+
+    <select id="boardSize" onchange="changeBoardSize()">
+        <option value="3">3 × 3</option>
+        <option value="4">4 × 4</option>
+        <option value="5">5 × 5</option>
+    </select>
+
+    <button onclick="resetGame()">Restart</button>
+
+</div>
+
+<h2 id="status">Your Turn (X)</h2>
+
+<div id="board"></div>
+
+<!-- SCOREBOARD -->
+<div class="scoreboard">
+    <h3>Scoreboard</h3>
+    <p>X: <span id="scoreX">0</span> | O: <span id="scoreO">0</span></p>
+</div>
+
+<!-- LEADERBOARD -->
+<div class="leaderboard">
+    <h3>Leaderboard 🏆</h3>
+    <input type="text" id="playerName" placeholder="Enter your name">
+    <button onclick="saveScore()">Save Score</button>
+    <ul id="leaderboard"></ul>
+</div>
+
+<script src="script.js"></script>
+<script src="/socket.io/socket.io.js"></script>
+</body>
+</html>

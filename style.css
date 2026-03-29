@@ -1,0 +1,71 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+.controls {
+    margin: 15px;
+}
+
+#board {
+    display: grid;
+    gap: 10px;
+    justify-content: center;
+    margin: 20px;
+}
+
+.cell {
+    width: 80px;
+    height: 80px;
+    background: white;
+    color: black;
+    font-size: 2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.cell:hover {
+    transform: scale(1.1);
+}
+
+.win {
+    background: lime !important;
+    animation: pulse 0.5s infinite alternate;
+}
+
+@keyframes pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.2); }
+}
+
+.scoreboard, .leaderboard {
+    margin-top: 20px;
+}
+
+input {
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background: orange;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkorange;
+}
